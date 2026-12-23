@@ -44,7 +44,7 @@ I focus on useful product behavior: clear interfaces, bounded processing, eviden
 | [Nabr](https://hasan-alhasan-atelier.vercel.app/en/work/nabr) | Windows transcription application with Syrian-dialect support and editable text output. |
 | [AI Team OS](https://ai-team-os-ten.vercel.app/) | AI-enabled team workspace and product interface contribution. |
 | [Active Syrians Connect](https://active-syrians-connect.vercel.app/) | Professional profile and community connection experience. |
-| [AI Launch Lab](https://launchlab.hiastcie.workers.dev/) | Program platform and application-flow contribution with the project team. |
+| [AI Launch Lab](https://hiast-cie.sy/ailaunchlab) | Program platform and application-flow contribution with the project team. |
 
 Previous collaborative frontend contributions include [Fatora.io](https://fatora.io/) and [Dollani Camp](https://dollanicamp.com/). Project scope is described in the portfolio; collaborative work is not presented as sole ownership.
 
