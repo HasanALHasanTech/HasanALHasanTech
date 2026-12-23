@@ -1,11 +1,11 @@
 <!-- Profile README for HasanALHasanTech -->
 
 <div align="center">
-  <img src="https://hasan-alhasan-atelier.vercel.app/images/hasan-portrait.jpeg" alt="Hasan ALHasan" width="132" style="border-radius:50%;" />
+  <img src="https://hasan-tech-portfolio.vercel.app/images/hasan-portrait.jpeg" alt="Hasan ALHasan" width="132" style="border-radius:50%;" />
   <h1>Hasan ALHasan</h1>
   <p><strong>AI & Automation Solutions · Full-Stack Product Development</strong></p>
   <p>
-    <a href="https://hasan-alhasan-atelier.vercel.app/en">Portfolio</a>
+    <a href="https://hasan-tech-portfolio.vercel.app/en">Portfolio</a>
     · <a href="https://linkedin.com/in/hasanalhasan">LinkedIn</a>
     · <a href="mailto:hasanelhasan.me@gmail.com">Email</a>
   </p>
@@ -33,18 +33,16 @@ I focus on useful product behavior: clear interfaces, bounded processing, eviden
 
 | Project | What it demonstrates |
 |---|---|
-| [Portfolio & AI Tools](https://hasan-alhasan-atelier.vercel.app/en) | Bilingual portfolio with interactive AI, data, and workflow workspaces. |
-| [EvidenceFlow](https://hasan-alhasan-atelier.vercel.app/en/projects/evidence) | Evidence-linked invoice and opportunity extraction with human review and approved exports. |
-| [Data Quality Studio](https://hasan-alhasan-atelier.vercel.app/en/projects/quality) | Browser-local CSV/TSV inspection, validation, duplicate checks, and reviewed exports. |
-| [Meeting to Actions](https://hasan-alhasan-atelier.vercel.app/en/projects/meetings) | Meeting-note parsing, optional AI extraction, source quotations, and approval-gated exports. |
-| [Research Agent](https://hasan-alhasan-atelier.vercel.app/en/projects/research) | Source collection, retrieval, and cited synthesis over allowlisted feeds and supplied documents. |
-| [Workflow Studio](https://hasan-alhasan-atelier.vercel.app/en/projects/workflows) | Configurable data-processing steps with validation and execution traces. |
-| [MCP Tools](https://hasan-alhasan-atelier.vercel.app/en/projects/mcp) | A bounded, read-only JSON-RPC tool interface. |
+| [Portfolio & AI Tools](https://hasan-tech-portfolio.vercel.app/en) | Bilingual portfolio with interactive AI, data, and workflow workspaces. |
+| [EvidenceFlow](https://hasan-tech-portfolio.vercel.app/en/projects/evidence) | Evidence-linked invoice and opportunity extraction with human review and approved exports. |
+| [Data Quality Studio](https://hasan-tech-portfolio.vercel.app/en/projects/quality) | Browser-local CSV/TSV inspection, validation, duplicate checks, and reviewed exports. |
+| [Meeting to Actions](https://hasan-tech-portfolio.vercel.app/en/projects/meetings) | Meeting-note parsing, optional AI extraction, source quotations, and approval-gated exports. |
+| [Research Agent](https://hasan-tech-portfolio.vercel.app/en/projects/research) | Source collection, retrieval, and cited synthesis over allowlisted feeds and supplied documents. |
+| [Workflow Studio](https://hasan-tech-portfolio.vercel.app/en/projects/workflows) | Configurable data-processing steps with validation and execution traces. |
+| [MCP Tools](https://hasan-tech-portfolio.vercel.app/en/projects/mcp) | A bounded, read-only JSON-RPC tool interface. |
 | [Mirfaq](https://mirfaq.mirfaq-platform.workers.dev/) | QR-based maintenance request flow and team dashboard; product design and implementation contribution. |
-| [Nabr](https://hasan-alhasan-atelier.vercel.app/en/work/nabr) | Windows transcription application with Syrian-dialect support and editable text output. |
+| [Nabr](https://hasan-tech-portfolio.vercel.app/en/work/nabr) | Windows transcription application with Syrian-dialect support and editable text output. |
 | [AI Team OS](https://ai-team-os-ten.vercel.app/) | AI-enabled team workspace and product interface contribution. |
-| [Active Syrians Connect](https://active-syrians-connect.vercel.app/) | Professional profile and community connection experience. |
-| [AI Launch Lab](https://hiast-cie.sy/ailaunchlab) | Program platform and application-flow contribution with the project team. |
 
 Previous collaborative frontend contributions include [Fatora.io](https://fatora.io/) and [Dollani Camp](https://dollanicamp.com/). Project scope is described in the portfolio; collaborative work is not presented as sole ownership.
 
@@ -69,7 +67,7 @@ In progress.
 ---
 
 <div align="center">
-  <strong>Explore the work:</strong> <a href="https://hasan-alhasan-atelier.vercel.app/en">hasan-alhasan-atelier.vercel.app</a>
+  <strong>Explore the work:</strong> <a href="https://hasan-tech-portfolio.vercel.app/en">hasan-alhasan-atelier.vercel.app</a>
   <br />
   <sub>Building useful software with thoughtful AI integration and clear engineering boundaries.</sub>
 </div>
